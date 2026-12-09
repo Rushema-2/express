@@ -3,8 +3,8 @@ import dotenv from "dotenv"
 
 dotenv.config()
 cloudinary.config({
-    cloud_name: process.env.CLOUDINARY_NAME,
-    api_key: process.env.CLOUDINARY_API_FEY,
+    cloud_name: process.env.CLOAUDINARY_NAME,
+    api_key: process.env.API_KEY,
     api_secret: process.env.API_SCRETE,
     secure: true
 })

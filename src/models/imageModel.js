@@ -9,12 +9,12 @@ const imageSchema = new mongoose.Schema({
         url: {
             type: String,
             required: true
-        },
-        createdAt: {
+        } 
+    },
+     createdAt: {
             type: Date,
             default: Date.now
         }
-    }
 });
 
 const Image = mongoose.model("Image", imageSchema)
